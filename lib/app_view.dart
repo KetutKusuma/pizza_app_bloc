@@ -50,7 +50,7 @@ class MyAppView extends StatelessWidget {
               child: const HomeScreen(),
             );
           } else {
-            return WelcomScreenDisini();
+            return const WelcomScreenDisini();
             // return const WelcomeScreen(); // ini ngebug
           }
         },
